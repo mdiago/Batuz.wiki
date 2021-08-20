@@ -13,7 +13,7 @@ Batuz es la materialización de la estrategia integral de control tributario vas
 
 ***
 
-Software garante: sistema informático o conjunto de programas, instrucciones y
+<u>Software garante</u>: sistema informático o conjunto de programas, instrucciones y
 reglas informáticas, garantes de la trazabilidad e inviolabilidad de los registros que
 documentan las entregas de bienes y prestaciones de servicios a que se refieren
 los artículos 122 bis y 113 bis de las Normas Forales del Impuesto sobre Sociedades
