@@ -1,7 +1,14 @@
 
-## Normativa
+# Normativa
 
-### 2020-09-11 ORDEN FORAL 1482-2020, de 9 de septiembre
+## 2020-09-11 ORDEN FORAL 1482-2020, de 9 de septiembre
 
 Batuz es la materialización de la estrategia integral de control tributario vasca en un Sistema integral de control de los rendimientos de las actividades económicas. 'Software garante' de la trazabilidad e inviolabilidad de los registros que documenten las entregas de bienes y prestaciones de servicios, es la definición dela norma para este desarrollo.
 
+### Sección primera
+
+**características y especificaciones técnicas y funcionales del software garante**
+
+### Sección segunda
+
+**contenido y forma de presentación de la declaración de alta en el registro de software garante**
