@@ -166,6 +166,9 @@ garante.
 
 Los ficheros de alta y de anulación deberán firmarse electrónicamente. Las facturas o justificantes de la entrega de bienes o de la prestación de servicios deberán incluir un código identificativo y un código QR.
 
+Mediante el código identificativo o el código QR el destinatario de la factura o justificante podrá verificar, a través
+de la Sede electrónica de la Diputación Foral de Bizkaia, el cumplimiento por parte de los obligados tributarios emisores de dicha factura o justificante de las obligaciones establecidas en el apartado 1 del artículo 122 bis de la Norma Foral de Impuesto sobre Sociedades y en el apartado 1 del artículo 113 bis de la Norma Foral del Impuesto sobre la Renta de las Personas Físicas.
+
 * Especificaciones firma electrónica (anexo III)
 ***
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
