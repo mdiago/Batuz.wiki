@@ -22,6 +22,8 @@ elaborado por una persona o entidad desarrolladora e inscrito en el registro de
 software garante.
 zzz
 
+
+***
 * Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
 
 zzz
