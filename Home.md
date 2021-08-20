@@ -93,6 +93,62 @@ obligaciones de facturación.
 5. La fecha y hora de expedición de la factura o justificante, y la fecha en que se
 hayan efectuado las operaciones que se documentan o en la que, en su caso, se haya recibido el pago anticipado, siempre que se trate de una fecha distinta a la de expedición de la factura o justificante.
 
+6. El tipo de factura expedida, indicando si se trata de una factura completa o simplificada.
+
+7. Si la factura tiene la consideración de rectificativa, de acuerdo con lo previsto en
+el artículo 15 de Reglamento por el que se regulan las obligaciones de facturación,
+se indicará su tipo, características y, en particular, la identificación de las
+facturas rectificadas.
+
+8. Si la factura corresponde a una factura emitida en sustitución de facturas simplificadas
+expedidas con anterioridad, se identificarán las facturas simplificadas
+sustituidas.
+
+9. La descripción general de las operaciones. No será necesaria la inclusión de una descripción detallada de las entregas de
+bienes y/o prestaciones de servicios documentadas en la factura o justificante.
+
+10. El importe total de la factura o justificante, y en su caso, el importe de la retención
+soportada.
+
+11. Indicación del régimen aplicado a las operaciones documentadas a efectos del
+Impuesto sobre el Valor Añadido o en relación con otras situaciones con trascendencia
+tributaria de acuerdo con las claves especificadas en el anexo I de la
+presente Orden Foral.
+
+12. La base imponible de las operaciones, determinada conforme a los artículos 78
+y 79 de la Norma Foral del Impuesto sobre el Valor Añadido, el tipo o tipos impositivos
+aplicados, la cuota del Impuesto sobre el Valor Añadido, el tipo o tipos
+del recargo de equivalencia aplicados, y la cuota del recargo de equivalencia.
+En particular, se informará de si la operación documentada ha sido realizada por
+una persona contribuyente a la que le sea de aplicación el régimen simplificado
+o el régimen de recargo de equivalencia del Impuesto sobre el Valor Añadido.
+
+13. En el supuesto de que la operación que se documenta esté exenta del Impuesto
+sobre el Valor Añadido, el importe de la base imponible exenta e indicación de
+la causa de exención de acuerdo con las claves recogidas en el anexo I de la
+presente Orden Foral.
+
+14. En el caso de que la operación no se encuentre sujeta al Impuesto sobre el
+Valor Añadido, el importe que corresponde a dicha operación y la causa de la
+no sujeción al impuesto de acuerdo con las claves recogidas en el anexo I de la
+presente Orden Foral.
+
+15. El número y, en su caso, la serie de la factura o justificante anterior, la fecha de
+expedición y primeras 100 posiciones de la firma electrónica del fichero de alta
+de operación con software garante correspondiente a la factura o justificante
+anterior.
+
+16. La siguiente información del software garante que genera el fichero: el nombre,
+el número de identificación fiscal y nombre y apellidos, la razón o denominación
+social completa de la persona o entidad desarrolladora, y la licencia asignada por
+la Diputación Foral de Bizkaia o, en su caso, por la Diputación Foral de Álava o
+por la Diputación Foral de Gipuzkoa. Esta información deberá corresponder con
+el alta en el registro de software garante al que se refiere el artículo 10 del Reglamento
+por el que se regulan las obligaciones tributarias formales del Territorio
+Histórico de Bizkaia, aprobado por Decreto Foral 205/2008, de 22 de diciembre.
+Asimismo, se deberá incluir el código de la versión del software garante.
+
+
 
 * Especificaciones firma electrónica (anexo III)
 ***
