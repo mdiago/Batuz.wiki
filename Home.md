@@ -176,6 +176,23 @@ en libro de ingresos y ventas o libro de facturas emitidas.
 
 2. Los plazos de conservación serán de 4 años respecto del origen de la obligación tributaria, lo que en términos prácticos sería, actuando con prudencia el equivalente a 5 años para las facturas de compras de bines o servicios corrientes, y de 5 años desde al última cuota de amortización de los elementos de inversión (es decir, todo lo más 55 años).
 
+<u>Funcionalidad de verificación presencial de los softwares garantes</u>
+
+Los softwares garantes deberán disponer de una funcionalidad de verificación presencial,
+en virtud de la cual deberán mostrar la siguiente información en una única pantalla
+del dispositivo de facturación:
+
+1. Número de identificación fiscal y apellidos y nombre o razón social o denominación
+de la persona o entidad desarrolladora del software garante utilizado desde
+el dispositivo.
+
+2. Nombre del software garante utilizado desde el dispositivo.
+
+3. Versión del software garante utilizado desde el dispositivo.
+
+4. Con carácter opcional, se podrá mostrar igualmente el número de serie del dispositivo
+desde el cual se muestra la anterior información.
+
 * Especificaciones firma electrónica (anexo III)
 ***
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
