@@ -23,9 +23,8 @@ software garante.
 zzz
 
 
-***
 * Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
-
+***
 zzz
 
 * Especificaciones firma electrónica (anexo III)
