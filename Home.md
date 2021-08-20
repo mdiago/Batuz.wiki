@@ -148,7 +148,23 @@ por el que se regulan las obligaciones tributarias formales del Territorio
 Histórico de Bizkaia, aprobado por Decreto Foral 205/2008, de 22 de diciembre.
 Asimismo, se deberá incluir el código de la versión del software garante.
 
+<u>Fichero de anulación</u>: 
 
+1. Número de identificación fiscal y nombre y apellidos, razón o denominación social
+completa de la persona o entidad emisora de la factura o justificante.
+
+2. La siguiente información del software garante que genera el fichero: el nombre,
+el número de identificación fiscal y nombre y apellidos, la razón o denominación
+social completa de la persona o entidad desarrolladora, y la licencia asignada
+por la Diputación Foral de Bizkaia o, en su caso, por la Diputación Foral de Álava
+o por la Diputación Foral de Gipuzkoa. Esta información deberá coincidir con la
+facilitada en el alta en el registro de software garante al que se refiere el artículo
+10 del Reglamento por el que se regulan las obligaciones tributarias formales
+del Territorio Histórico de Bizkaia, aprobado por Decreto Foral 205/2008, de 22
+de diciembre. Asimismo, se deberá incluir el código de la versión del software
+garante.
+
+Los ficheros de alta y de anulación deberán firmarse electrónicamente. Las facturas o justificantes de la entrega de bienes o de la prestación de servicios deberán incluir un código identificativo y un código QR.
 
 * Especificaciones firma electrónica (anexo III)
 ***
