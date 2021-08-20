@@ -12,9 +12,12 @@ Batuz es la materialización de la estrategia integral de control tributario vas
 * **Definiciones**
 
 
-
+zzz
 
 * Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
+
+zzz
+
 * Especificaciones firma electrónica (anexo III)
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
 
