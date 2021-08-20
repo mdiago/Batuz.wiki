@@ -193,6 +193,40 @@ el dispositivo.
 4. Con carácter opcional, se podrá mostrar igualmente el número de serie del dispositivo
 desde el cual se muestra la anterior información.
 
+<u>Requisitos adicionales aplicaciones de escritorio</u>
+
+1. Firma electrónica del software garante.
+
+2. Conservación de las distintas versiones del software garante.
+
+3. El archivo instalable en virtud del cual se realiza la distribución del software garante
+deberá firmarse electrónicamente por la persona o entidad desarrolladora
+mediante un certificado electrónico de firma de código emitido por una entidad
+certificadora reconocida. El certificado deberá mostrar información que garantice
+la identidad del autor o autora y asegurar la integridad del software.
+
+4. La instalación de un software garante que tenga la consideración de aplicación
+de escritorio deberá solicitar la conformidad del usuario o usuaria.
+
+5. El archivo informático ejecutable del software garante mediante el cual se arranca
+dicho software deberá firmarse electrónicamente por la persona o entidad
+desarrolladora mediante un certificado electrónico de firma de código emitido por
+una entidad certificadora reconocida.
+
+6. El requisito adicional de conservación de las distintas versiones del software
+garante que tengan la consideración de aplicación de escritorio, al que se refiere la letra
+b) del apartado 1 anterior, supondrá que la persona o entidad desarrolladora deberá
+conservar todas las versiones de los softwares garantes distribuidos a sus usuarios y
+usuarias.
+
+<u>Control de versión</u>
+
+Tanto los softwares garantes que tengan la consideración de aplicación de escritorio
+como los que tengan la consideración de aplicación con arquitectura distribuida
+deberán identificar sus diferentes versiones mediante un código, que vendrá informado
+en los ficheros de alta y de anulación de operación con software garante que se generen
+mediante la utilización de dichos softwares en el campo «versión del software».
+
 * Especificaciones firma electrónica (anexo III)
 ***
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
