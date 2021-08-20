@@ -171,6 +171,11 @@ de la Sede electrónica de la Diputación Foral de Bizkaia, el cumplimiento por 
 
 <u>Remisión a la Administración tributaria de los ficheros de alta y de anulación</u>
 
+1. Los empresarios deberán registrar los ficheros de alta y de anulación de operación con software garante
+en libro de ingresos y ventas o libro de facturas emitidas.
+
+2. 
+
 * Especificaciones firma electrónica (anexo III)
 ***
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
