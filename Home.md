@@ -10,7 +10,6 @@ Batuz es la materialización de la estrategia integral de control tributario vas
 **Características y especificaciones técnicas y funcionales del software garante**
 
 * **Definiciones**
-
 ***
 
 <u>Software garante</u>: Sistema informático o conjunto de programas, instrucciones y
@@ -73,12 +72,32 @@ remoto.
 * Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
 ***
 
-<u>Fichero de alta</u>
+<u>Fichero de alta</u>: 
 
+1. Número de identificación fiscal y nombre y apellidos, razón o denominación social
+completa de la persona o entidad emisora de la factura o justificante.
+
+2. Cuando sea obligatorio de acuerdo con lo previsto en el Reglamento por el que
+se regulan las obligaciones de facturación, el número de identificación fiscal (en
+su caso, atribuido por la Administración tributaria competente de cualquier Estado
+miembro de la Unión Europea) y nombre y apellidos, razón o denominación
+social completa del destinatario o destinataria de las operaciones.
+
+3. Indicación de si la factura o justificante ha sido emitido por la propia persona
+o entidad que realiza las operaciones, por sus destinarios o por terceros, de
+acuerdo con lo previsto en el artículo 5 del Reglamento por el que se regulan las
+obligaciones de facturación.
+
+4. El número y, en su caso, serie de la factura o justificante.
+
+5. La fecha y hora de expedición de la factura o justificante, y la fecha en que se
+hayan efectuado las operaciones que se documentan o en la que, en su caso, se haya recibido el pago anticipado, siempre que se trate de una fecha distinta a la de expedición de la factura o justificante.
 
 
 * Especificaciones firma electrónica (anexo III)
+***
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
+***
 
 ### Sección segunda
 
