@@ -20,8 +20,55 @@ los artículos 122 bis y 113 bis de las Normas Forales del Impuesto sobre Socied
 y del Impuesto sobre la Renta de las Personas Físicas, respectivamente,
 elaborado por una persona o entidad desarrolladora e inscrito en el registro de
 software garante.
-zzz
 
+<u>Registro de software garante</u>: registro regulado en el artículo 10 del Reglamento
+por el que se regulan las obligaciones tributarias formales del Territorio Histórico
+de Bizkaia, aprobado por Decreto Foral 205/2008, de 22 de diciembre, formado
+por las personas y entidades desarrolladoras de software garante y por los softwares
+garantes desarrollados por las mismas.
+
+Persona o entidad desarrolladora</u>: persona física o jurídica, o entidad sin personalidad
+jurídica que haya desarrollado un software garante que se ha inscrito en el
+registro de software garante.
+
+<u>Factura o justificante</u>: documento en soporte papel o en soporte electrónico expedido
+de acuerdo con lo establecido en el Reglamento por el que se regulan las obligaciones de facturación, aprobado por el Decreto Foral de la Diputación Foral de Bizkaia 4/2013, de 22 de enero, u otro documento en soporte papel o en soporte
+electrónico, con el mismo contenido que el anterior, que acredite la entrega de
+bienes o la prestación de servicios realizada por un o una contribuyente que debe
+utilizar un software garante.
+
+<u>Fichero de alta de operación con software garante (fichero «TicketBAI»)</u>: fichero
+en formato XML que se obtiene con carácter previo a la emisión de una factura o
+justificante, con la estructura, contenido y características que se especifican en el
+anexo I de la presente Orden Foral.
+
+<u>Fichero de anulación de operación con software garante (fichero «TicketBAI» de
+anulación)</u>: fichero en formato XML que se obtiene con carácter previo a la anulación
+de una factura o justificante, con la estructura, contenido y características que
+se especifican en el anexo II de la presente Orden Foral.
+
+<u>Código identificativo</u>: código alfanumérico, identificativo de una factura o justificante
+generado con un software garante, cuyas especificaciones se recogen en el
+anexo IV de la presente Orden Foral.
+
+<u>Código QR</u>: código de barras bidimensional que puede almacenar los datos codificados,
+identificativos de una factura o justificante generado con un software garante,
+cuyas especificaciones se recogen en el anexo IV de la presente Orden Foral.
+
+<u>Aplicación de escritorio</u>: software garante que se distribuye en un archivo informático
+de forma telemática, a través de internet, o mediante soporte físico. Por tanto,
+existe una copia física del software garante en cada dispositivo de facturación que
+lo utiliza.
+
+<u>Aplicación con arquitectura distribuida</u>: software garante centralizado en un servidor
+o conjunto de servidores, por lo que, a diferencia de la aplicación de escritorio,
+no es objeto de distribución entre sus usuarios y usuarias, ya que estas personas
+acceden al mismo a través de un cliente ligero estándar (por ejemplo, un navegador
+web).
+
+<u>Dispositivo de facturación</u>: dispositivo desde el que se accede al software garante,
+independientemente de que dicho dispositivo acceda a él a través de un servidor
+remoto.
 
 * Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
 ***
