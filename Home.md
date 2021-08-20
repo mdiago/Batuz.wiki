@@ -75,14 +75,7 @@ remoto.
 
 <u>Fichero de alta</u>
 
-* Número de identificación fiscal y nombre y apellidos, razón o denominación social
-completa de la persona o entidad emisora de la factura o justificante.
 
-* Cuando sea obligatorio de acuerdo con lo previsto en el Reglamento por el que
-se regulan las obligaciones de facturación, el número de identificación fiscal (en
-su caso, atribuido por la Administración tributaria competente de cualquier Estado
-miembro de la Unión Europea) y nombre y apellidos, razón o denominación
-social completa del destinatario o destinataria de las operaciones.
 
 * Especificaciones firma electrónica (anexo III)
 * Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
