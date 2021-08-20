@@ -3,7 +3,7 @@
 
 ## 2020-09-11 ORDEN FORAL 1482-2020, de 9 de septiembre
 
-Batuz es la materialización de la estrategia integral de control tributario vasca en un Sistema integral de control de los rendimientos de las actividades económicas. 'Software garante' de la trazabilidad e inviolabilidad de los registros que documenten las entregas de bienes y prestaciones de servicios, es la definición dela norma para este desarrollo.
+Batuz es la materialización de la estrategia integral de control tributario vasca en un Sistema integral de control de los rendimientos de las actividades económicas. 'Software garante' de la trazabilidad e inviolabilidad de los registros que documenten las entregas de bienes y prestaciones de servicios, es la definición que la norma da a este desarrollo.
 
 ### Sección primera
 
