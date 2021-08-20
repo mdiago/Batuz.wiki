@@ -9,6 +9,11 @@ Batuz es la materialización de la estrategia integral de control tributario vas
 
 **Características y especificaciones técnicas y funcionales del software garante**
 
+* Definiciones
+* Especificaciones ficheros de alta y de anulación de operación con software garante (anexos I y II)
+* Especificaciones firma electrónica (anexo III)
+* Especificaciones código identificativo y el código QR incluidos en las facturas o justificantes
+
 ### Sección segunda
 
 **Contenido y forma de presentación de la declaración de alta en el registro de software garante**
