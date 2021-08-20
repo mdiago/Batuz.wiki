@@ -174,7 +174,7 @@ de la Sede electrónica de la Diputación Foral de Bizkaia, el cumplimiento por 
 1. Los empresarios deberán registrar los ficheros de alta y de anulación de operación con software garante
 en libro de ingresos y ventas o libro de facturas emitidas.
 
-2. 
+2. Los plazos de conservación serán de 4 años respecto del origen de la obligación tributaria, lo que en términos prácticos sería, actuando con prudencia el equivalente a 5 años para las facturas de compras de bines o servicios corrientes, y de 5 años desde al última cuota de amortización de los elementos de inversión (es decir, todo lo más 55 años).
 
 * Especificaciones firma electrónica (anexo III)
 ***
