@@ -37,3 +37,17 @@ En particular, manifiesto que:
 * Que, por las entregas de bienes y prestaciones de servicios, y con carácter previo a la expedición de la factura u otro documento en soporte electrónico o en soporte papel que justifique las operaciones, se generará un fichero informático firmado de forma electrónica, en el formato, con el contenido y con las características especificadas reglamentariamente y en la Orden Foral ORDEN FORAL 1482/2020, de 9 de septiembre de la Diputación Foral de Bizkaia.
 En particular, el fichero informático al que hace referencia esta letra contiene la identificación de la factura o documento en soporte electrónico o en soporte papel que justifique la operación inmediatamente anterior a aquella o aquel al que hace referencia la letra b) siguiente, así como la identificación de la persona o entidad desarrolladora del software utilizado.
 
+* Que la factura u otro documento en soporte electrónico o en soporte papel que justifique las operaciones incluirá un código identificativo del documento y un código «QR», generados de acuerdo con lo dispuesto en las especificaciones establecidas en la presente Orden Foral.
+
+* Que, siempre que el software a que se refiere la presente declaración de alta en el Registro de software garante sea objeto de comercialización y de utilización por personas obligadas tributarias sujetas a la competencia normativa en el Impuesto sobre Sociedades, en el Impuesto sobre la Renta de las Personas Físicas, o en Impuesto sobre la Renta de no Residentes, de los Territorios Históricos de Araba/Álava o Gipuzkoa, dicho software cumple de forma incondicionada sin salvedad ni reserva alguna, todas las condiciones y requisitos establecidos en la normativa vigente en la materia de dichos Territorios Históricos.
+
+* Que es conocedor del régimen sancionador asociado al incumplimiento de las condiciones y requisitos del software garante.
+
+* Que posee toda la documentación acreditativa de lo anteriormente indicado y se compromete a conservarla, así como a su presentación a requerimiento de la Administración para su comprobación.
+
+* Que, junto con la declaración de alta, se aporta una memoria descriptiva de los procedimientos técnicos empleados para el cumplimiento por el software de lo dispuesto en el apartado 1 de los artículos 122 bis y 113 bis de las Normas Forales del Impuesto sobre Sociedades y del Impuesto sobre la Renta de las Personas Físicas, respectivamente, y en la presente Orden Foral.
+
+* Que se compromete a mantener el cumplimiento de los requisitos y condiciones durante el período de tiempo en que el software esté inscrito en el Registro de software garante, así como a adaptarlo a las modificaciones que de sus condiciones y requisitos pudieran producirse.
+
+*Que se compromete a subsanar en todas las distribuciones del software, tan pronto como lo detecte, cualquier error o anomalía que afecte al cumplimiento de las condiciones y requisitos del software garante establecidos en la normativa citada anteriormente.
+
