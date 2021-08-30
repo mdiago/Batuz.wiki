@@ -2,7 +2,7 @@
 
 ## 1. Las personas y entidades desarrolladoras de software garante que deseen inscribir los softwares que hayan desarrollado en el registro de software garante a que se refiere el artículo 10 del Reglamento por el que se regulan las obligaciones tributarias formales del Territorio Histórico de Bizkaia, aprobado por Decreto Foral 205/2008, de 22 de diciembre, deberán presentar una declaración de alta en el mismo.
 
-## 2. La declaración de alta deberá presentarse a través de la Sede electrónica de la Diputación Foral de Bizkaia, mediante la cumplimentación del formulario que se ponga a su disposición a estos efectos, con el siguiente contenido:
+## 2. La declaración de alta deberá presentarse a través de la Sede electrónica de la Diputación Foral de Bizkaia, mediante la cumplimentación del [formulario que se ponga a su disposición a estos efectos](https://www.ebizkaia.eus/es/catalogo-de-tramites-y-servicios?procID=1660), con el siguiente contenido:
 
 ### a) Número de identificación fiscal y nombre y apellidos, razón o denominación social completa de la persona o entidad desarrolladora del software garante.
 
