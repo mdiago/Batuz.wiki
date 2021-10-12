@@ -1,3 +1,4 @@
+En el proyecto Batuz.Test podemos encontrar un ejemplo de generación de pdf de factura. Basado en dicho código hemos realizado el siguiente ejemplo:
 
 
 ```C#
