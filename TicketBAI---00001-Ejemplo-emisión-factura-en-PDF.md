@@ -73,7 +73,7 @@ Documento documento = new Documento()
 documento.CalcularImpuestos();            
 
 // Texto html de plantilla de factura
-var plantillaFacturaHtml = Resources.factura;            
+var plantillaFacturaHtml = File.ReadAllText(@"C:\Users\usuario\Documents\plantillaFactura.html");            
 RenderizadorHtml renderizadorHtml = new RenderizadorHtml(documento, 
     plantillaFacturaHtml);
 // Texto html completado con los datos del documento
